@@ -9,7 +9,7 @@ Com foco em Engenharia de Dados e Business Intelligence, busco constantemente ot
 ## Projetos Selecionados
 
 ### 1. Monitoramento de Produtividade Pública (Dashboard Interativo)
-**[Clique aqui para visualizar o Dashboard](https://rocha-matheus.github.io/portfolio/dashboard-ministerio-publico.html)**
+**[Clique aqui para visualizar o Dashboard](https://o-hugo.github.io/portfolio/dashboard-ministerio-publico.html)**
 *   **Descrição**: Dashboard de alta performance para visualização de métricas de produtividade. Integra Controle Estatístico de Processo (CEP) e decomposição de séries temporais.
 *   **Tecnologias**: HTML5, CSS3, JavaScript, Chart.js.
 
@@ -22,6 +22,14 @@ Com foco em Engenharia de Dados e Business Intelligence, busco constantemente ot
 **[Ver Notebook do Projeto](./02_Python_Sklearn_Classification.ipynb)**
 *   **Descrição**: Projeto desenvolvido para a disciplina Introdução à Ciência de Dados na UFAM. Estudo preditivo utilizando algoritmos de classificação para identificar riscos de evasão.
 *   **Tecnologias**: Python, Scikit-learn, Seaborn, Pandas.
+
+### 4. Monitoramento Bayesiano com BSTS e CUSUM
+**[Ver Repositório do Projeto](https://github.com/o-hugo/bsts_bayesian_cusum_monitoring_censored)**
+*   **Descrição**: Modelo estrutural bayesiano (BSTS, com tendência local linear e sazonalidade mensal) combinado com CUSUM sobre os resíduos padronizados das previsões de um passo, para detectar mudanças de patamar sustentadas. Usa dados sintéticos gerados por script próprio.
+*   **Tecnologias**: Python, statsmodels.
+
+### Índice completo de projetos
+Todos os projetos, com a política de dados sintéticos e a regra de autoria, estão em **[o-hugo/projetos-estatistica](https://github.com/o-hugo/projetos-estatistica)**.
 
 ---
 
@@ -40,5 +48,5 @@ Com foco em Engenharia de Dados e Business Intelligence, busco constantemente ot
 
 ---
 
-**Última atualização**: Maio 2026
+**Última atualização**: Dezembro 2026
 **Status**: Em desenvolvimento ativo
